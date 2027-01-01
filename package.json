@@ -22,13 +22,13 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@vitest/coverage-v8": "^5.1.1",
-    "eslint": "^10.15.0",
-    "globals": "^17.14.0",
-    "http_ece": "^1.2.1",
-    "prettier": "^3.10.1",
+    "@vitest/coverage-v8": "^5.1.2",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "http_ece": "^1.2.3",
+    "prettier": "^3.10.3",
     "vitest": "^5.1.1",
-    "wrangler": "^4.166.0"
+    "wrangler": "^4.177.0"
   },
   "license": "MIT"
 }
